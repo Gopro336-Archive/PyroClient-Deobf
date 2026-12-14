@@ -1,3 +1,19 @@
+# PyroClient Deobf — Repository Archive
+
+Historical archive preserving the progression of `PyroClient-Deobf` across surviving community forks, ordered chronologically from the earliest preserved state to the final revision.
+
+> **Note:** The default `main` branch contains a clean single-commit snapshot of **`v2`** (the final revision in this archive). Every preserved revision is stored with its full, unaltered commit history in the branches listed below.
+
+---
+
+## Repository Timeline
+
+* **Version 1 — [`v1`](../../tree/v1)** · *Revision 01 (`HausemasterIssue`)*
+  │ Earliest preserved fork in chronological order.
+  │
+* **Version 2 — [`v2`](../../tree/v2)** · *Final Revision 02 (`Luxotick` — Current `main`)*
+  Latest preserved revision in the timeline, mirrored as the clean snapshot on `main`.
+
 # PyroClient-Deobf
 
 EDIT: Ima redo this one soon cus its pretty shit rn
